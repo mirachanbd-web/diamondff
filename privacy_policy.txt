@@ -1,0 +1,1 @@
+This app contains ads provided by Google AdMob to display personalized ads. AdMob may collect and use device information for personalization. Google Privacy Policy: https://policies.google.com/privacy
